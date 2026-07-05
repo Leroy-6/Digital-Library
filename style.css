@@ -1,0 +1,289 @@
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #fff7ed;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    border-bottom: 2px solid #fed7aa;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo i {
+    font-size: 3rem;
+    color: #ea580c;
+}
+
+.logo h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #9a3412;
+}
+
+.add-btn {
+    background-color: #ea580c;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.add-btn:hover {
+    background-color: #c2410c;
+}
+
+.search-bar {
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 1.25rem 1.25rem 1.25rem 3.5rem;
+    border: 2px solid #fed7aa;
+    border-radius: 9999px;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.search-bar i {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fb923c;
+    font-size: 1.3rem;
+}
+
+.books-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.book-card {
+    display: flex;
+    gap: 2rem;
+    background: white;
+    border: 1px solid #fed7aa;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 25px -5px rgb(249 115 22 / 0.15);
+}
+
+.cover {
+    width: 140px;
+    height: 190px;
+    flex-shrink: 0;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    border: 1px solid #fed7aa;
+}
+
+.cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.no-cover {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fef3c7;
+    font-size: 4rem;
+}
+
+.book-info h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.book-info p {
+    color: #c2410c;
+    margin: 0;
+}
+
+.actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.status {
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.read {
+    background: #a7f3d0;
+    color: #166534;
+}
+
+.unread {
+    background: #fed7aa;
+    color: #9a3412;
+}
+
+.read-btn, .delete-btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+}
+
+.read-btn {
+    background: #14b8a6;
+    color: white;
+}
+
+.delete-btn {
+    background: transparent;
+    color: #ef4444;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    width: 90%;
+    max-width: 480px;
+}
+
+.modal-content h2 {
+    margin-top: 0;
+    color: #9a3412;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #c2410c;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #fed7aa;
+    border-radius: 0.75rem;
+}
+
+.preview-img {
+    max-width: 120px;
+    margin-top: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.cancel-btn, .save-btn {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    border: 2px solid #fed7aa;
+    background: white;
+}
+
+.save-btn {
+    background: #ea580c;
+    color: white;
+    border: none;
+}
+
+.viewer-content {
+    background: white;
+    width: 95%;
+    max-width: 1100px;
+    height: 90vh;
+    border-radius: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.viewer-header {
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #fed7aa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pdf-frame {
+    flex: 1;
+    border: none;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 6rem 0;
+    color: #9f1239;
+}
+
+.empty-state i {
+    font-size: 6rem;
+    opacity: 0.3;
+}

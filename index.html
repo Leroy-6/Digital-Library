@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fa-solid fa-book-open"></i>
+                    <h1>Digital Library</h1>
+                </div>
+                <button onclick="showAddModal()" class="add-btn">
+                    <i class="fa-solid fa-plus"></i> Add Book
+                </button>
+            </div>
+        </header>
+
+        <div class="search-bar">
+            <input id="searchInput" onkeyup="searchBooks()" type="text" placeholder="Search books...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div id="booksContainer" class="books-list"></div>
+
+        <div id="emptyState" class="empty-state">
+            <i class="fa-solid fa-book"></i>
+            <h2>Your library is empty</h2>
+            <p>Add books to get started</p>
+        </div>
+    </div>
+
+    <!-- Add Modal -->
+    <div id="addModal" class="modal">
+        <div class="modal-content">
+            <h2>Add New Book</h2>
+            
+            <div class="form-group">
+                <label>Cover Image</label>
+                <input type="file" id="coverInput" accept="image/*">
+                <img id="coverPreview" class="preview-img">
+            </div>
+            <div class="form-group">
+                <label>Title</label>
+                <input id="titleInput" type="text">
+            </div>
+            <div class="form-group">
+                <label>Author</label>
+                <input id="authorInput" type="text">
+            </div>
+            <div class="form-group">
+                <label>Upload PDF Book</label>
+                <input type="file" id="pdfInput" accept=".pdf">
+                <p id="pdfName" class="file-name"></p>
+            </div>
+
+            <div class="modal-buttons">
+                <button onclick="hideModal()" class="cancel-btn">Cancel</button>
+                <button onclick="addBook()" class="save-btn">Add Book</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PDF Viewer -->
+    <div id="viewerModal" class="modal">
+        <div class="viewer-content">
+            <div class="viewer-header">
+                <h3 id="viewerTitle"></h3>
+                <button onclick="closeViewer()" class="close-btn">×</button>
+            </div>
+            <iframe id="pdfViewer" class="pdf-frame"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
